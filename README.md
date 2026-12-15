@@ -32,9 +32,7 @@ The program displays blocks, transactions, hashes, and blockchain validation.
 
 Blockchain Status: Valid
 
-### Intern Details
-Name: Your Name
-Intern ID: YOUR_INTERN_ID
-
+Name: Mokka Harish
+Intern ID: CIS1220
 ### Project
 Simple Private Ledger
